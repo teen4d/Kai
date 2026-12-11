@@ -38,6 +38,7 @@ android {
         }
         create("foss") {
             dimension = "distribution"
+            applicationIdSuffix = ".customteen"
             isDefault = true
         }
     }
