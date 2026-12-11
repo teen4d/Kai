@@ -103,10 +103,10 @@ import kotlin.time.ExperimentalTime
 import kotlin.uuid.ExperimentalUuidApi
 import kotlin.uuid.Uuid
 
-private const val MAX_TOOL_ITERATIONS = 15
-private const val MIN_TOOL_DISPLAY_MS = 2000L
-private const val MAX_REPEATED_TOOL_CALLS = 3
-private const val MAX_API_RETRIES = 2
+private const val MAX_TOOL_ITERATIONS = 50
+private const val MIN_TOOL_DISPLAY_MS = 300L
+private const val MAX_REPEATED_TOOL_CALLS = 5
+private const val MAX_API_RETRIES = 4
 private const val MAX_HEARTBEAT_MESSAGES = 50
 private const val ESTIMATED_CHARS_PER_TOKEN = 4
 private const val COMPACTION_THRESHOLD = 0.7 // Compact when history exceeds 70% of context window
